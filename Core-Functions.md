@@ -1,0 +1,1 @@
+Core functions, <strong><i>contained in the functions directory</i></strong>, are used throughout the main shell scripts in root of repository.
