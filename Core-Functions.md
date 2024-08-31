@@ -73,17 +73,18 @@ Queries Proxmox API using supplied values and allows the user to **select multip
         <tr>
             <td>-p, --pvesh</td>
             <td>pvesh</td>
-            <td>pvesh command, ex: pvesh get /cluster/sdn/zones --type simple --output json</td>
+            <td><p>pvesh command</p><p>
+ex: pvesh get /cluster/sdn/zones --type simple --output json</p></td>
         </tr>
         <tr>
             <td>-mc, --main_column</td>
             <td>main_column</td>
-            <td>Main column to grab, ex: zone</td>
+            <td><p>Main column to grab</p><p>ex: zone</p></td>
         </tr>
         <tr>
             <td>-sc, --second_column</td>
             <td>second_column</td>
-            <td>Secondary column to grab, ex: name</td>
+            <td><p>Secondary column to grab</p><p>ex: name</p></td>
         </tr>
     </tbody>
 </table>
@@ -111,7 +112,7 @@ Creates a **dialog inputbox**, which poses information or a question to the user
         <tr>
             <td>-p, --pvesh</td>
             <td>pvesh</td>
-            <td>pvesh command, ex: pvesh get /cluster/sdn/zones --type simple --output json</td>
+            <td><p>pvesh command</p><p>ex: pvesh get /cluster/sdn/zones --type simple --output json</p></td>
         </tr>
         <tr>
             <td>-s, --param</td>
@@ -169,12 +170,12 @@ The user is allowed to select **a single option**, which is 'returned' to a vari
         <tr>
             <td>-p, --pvesh</td>
             <td>pvesh</td>
-            <td>pvesh command, ex: pvesh get /cluster/sdn/zones --type simple --output json</td>
+            <td><p>pvesh command</p><p>ex: pvesh get /cluster/sdn/zones --type simple --output json</p></td>
         </tr>
         <tr>
             <td>-c, --column</td>
             <td>column</td>
-            <td>column to grab, ex: zone</td>
+            <td><p>column to grab</p><p>ex: zone</p></td>
         </tr>
         <tr>
             <td>-a, --auto</td>
