@@ -2,10 +2,11 @@
 
 Welcome to the proxmox-ve-utility-scripts wiki! 
 
-Please enjoy the AI-generated banner, the boxes surrounding the wizard are **servers and virtual machines** - **they are not air conditioners or de-humidifiers**!
+> [!NOTE]
+> Please enjoy the AI-generated banner, the boxes surrounding the wizard are **servers and virtual machines** - **they are not air conditioners or de-humidifiers**!
 
 This repository is a collection of Bash scripts designed to streamline tasks within Proxmox VE. 
 
 It aims to increase efficiency when performing administrative tasks like creating/destroying virtual machines, containers, and networks.
 
-The repository is continually developed as I learn more about Proxmox, virtualization, and Bash scripting!
+The repository is continually developed as I learn more about Proxmox, virtualization, and Bash scripting!  
