@@ -1,5 +1,8 @@
 Core functions, <strong><i>contained in the functions directory</i></strong>, are used throughout the main shell scripts in root of repository.
 
+> [!IMPORTANT]
+> Print help for any core function: ```./function.sh -h```
+
 # check_pve_item
 
 Checks existence of an item using Proxmox API or command line utilities.
@@ -7,44 +10,121 @@ Checks existence of an item using Proxmox API or command line utilities.
 For example, test existence of SDN zone or Virtual Machine ID.
 
 <table>
-<tr>
-<td>
-Input
-</td>
-<td>
-</td>
-</tr>
-</table>
+    <thead>
+        <tr>
+            <th>Switch</th>
+            <th>Name</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>-h, --help</td>
+            <td>help</td>
+            <td>Print this help and exit</td>
+        </tr>
+        <tr>
+            <td>-p, --pvesh</td>
+            <td>pvesh</td>
+            <td><p>pvesh command</p>
+<p>ex: pvesh get /cluster/sdn/zones --type simple --output json</p></td>
+        </tr>
+        <tr>
+            <td>-s, --param</td>
+            <td>param</td>
+            <td>search string, ex: "zone1"</td>
+        </tr>
+        <tr>
+            <td>-c, --param</td>
+            <td>param</td>
+            <td>column to search in, ex: zone</td>
+        </tr>
+    </tbody>
+</table>  
 
 # create_checklist
 
 Queries Proxmox API using supplied values and allows the user to **select multiple options** from a menu.
 
 <table>
-<tr>
-<td>
-Input
-</td>
-<td>
-</td>
-</tr>
+    <thead>
+        <tr>
+            <th>Switch</th>
+            <th>Name</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>-h, --help</td>
+            <td>help</td>
+            <td>Print this help and exit</td>
+        </tr>
+        <tr>
+            <td>-b, --backtitle</td>
+            <td>backtitle</td>
+            <td>Backtitle of the dialog</td>
+        </tr>
+        <tr>
+            <td>-t, --title</td>
+            <td>title</td>
+            <td>Title of the dialog</td>
+        </tr>
+        <tr>
+            <td>-p, --pvesh</td>
+            <td>pvesh</td>
+            <td>pvesh command, ex: pvesh get /cluster/sdn/zones --type simple --output json</td>
+        </tr>
+        <tr>
+            <td>-mc, --main_column</td>
+            <td>main_column</td>
+            <td>Main column to grab, ex: zone</td>
+        </tr>
+        <tr>
+            <td>-sc, --second_column</td>
+            <td>second_column</td>
+            <td>Secondary column to grab, ex: name</td>
+        </tr>
+    </tbody>
 </table>
 
-Selected options are 'returned' to a variable.
+Selected options are 'returned' to a variable.  
 
 # create_text_entry
 
 Creates a **dialog inputbox**, which poses information or a question to the user and allows them to type their reply.
 
 <table>
-<tr>
-<td>
-Input
-</td>
-<td>
-</td>
-</tr>
-</table>
+    <thead>
+        <tr>
+            <th>Switch</th>
+            <th>Name</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>-h, --help</td>
+            <td>help</td>
+            <td>Print this help and exit</td>
+        </tr>
+        <tr>
+            <td>-p, --pvesh</td>
+            <td>pvesh</td>
+            <td>pvesh command, ex: pvesh get /cluster/sdn/zones --type simple --output json</td>
+        </tr>
+        <tr>
+            <td>-s, --param</td>
+            <td>param</td>
+            <td>search string, ex: "zone1"</td>
+        </tr>
+        <tr>
+            <td>-c, --param</td>
+            <td>param</td>
+            <td>column to search in, ex: zone</td>
+        </tr>
+    </tbody>
+</table>  
 
 # functions
 
@@ -63,11 +143,43 @@ Queries Proxmox API and returns list that is presented to the user in a **dialog
 The user is allowed to select **a single option**, which is 'returned' to a variable.
 
 <table>
-<tr>
-<td>
-Input
-</td>
-<td>
-</td>
-</tr>
+    <thead>
+        <tr>
+            <th>Switch</th>
+            <th>Name</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>-h, --help</td>
+            <td>help</td>
+            <td>Print this help and exit</td>
+        </tr>
+        <tr>
+            <td>-b, --backtitle</td>
+            <td>backtitle</td>
+            <td>Backtitle of the dialog</td>
+        </tr>
+        <tr>
+            <td>-t, --title</td>
+            <td>title</td>
+            <td>Title of the dialog</td>
+        </tr>
+        <tr>
+            <td>-p, --pvesh</td>
+            <td>pvesh</td>
+            <td>pvesh command, ex: pvesh get /cluster/sdn/zones --type simple --output json</td>
+        </tr>
+        <tr>
+            <td>-c, --column</td>
+            <td>column</td>
+            <td>column to grab, ex: zone</td>
+        </tr>
+        <tr>
+            <td>-a, --auto</td>
+            <td>auto</td>
+            <td>auto return option if only one</td>
+        </tr>
+    </tbody>
 </table>
